@@ -1,0 +1,1 @@
+# end-of-line-trim-kata-01
